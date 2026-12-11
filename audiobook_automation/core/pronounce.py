@@ -162,6 +162,29 @@ LEXICON: dict[str, Fix] = {
     "nomisma": Fix(
         "noh-mizmah", "nˈɑːmɪsmə", "nˈoʊmˈɪzmə",
         "NAH-mis-muh. Greek: noh-MIZ-mah."),
+
+    # Sleep book, Shut Up, Brain (2026-12-10). Measured with espeak-ng en-us.
+    "Kleitman": Fix(
+        "Klightman", "klˈeɪtmən", "klˈaɪtmən",
+        "KLAYT-man. Unverified either way (no source gives it); the ei is read as in Klein, KLITE-man."),
+    "Kleitman's": Fix(
+        "Klightman's", "klˈeɪtmənz", "klˈaɪtmənz",
+        "Same error; the possessive is a separate whole word."),
+    "Borbely": Fix(
+        "Bor-baylee", "bˈɔːɹbli", "bˈɔːɹbˈeɪliː",
+        "Two syllables, BORB-lee. Alexander Borbély is BOR-bay-lee."),
+    "Rafinesque": Fix(
+        "Raff-inesk", "ɹˌæfaɪnˈɛsk", "ɹˈæfɪnˈɛsk",
+        "raf-eye-NESK. The naturalist (Rafinesque Hall, Mammoth Cave) is RAF-ih-nesk."),
+    "Espie": Fix(
+        "Esspee", "ɛspˈaɪ", "ˈɛspiː",
+        "ess-PIE. Colin Espie (Glasgow) is ESS-pee."),
+    "benzodiazepines": Fix(
+        "benzo-dye-azzapeens", "bˈɛnzoʊdˌɪeɪzpˌaɪnz", "bˈɛnzoʊdˈaɪˈæzɐpˌiːnz",
+        "Garbled, BEN-zoh-dih-ayz-pines. It is ben-zoh-dye-AZ-uh-peenz."),
+    "apnea": Fix(
+        "appnia", "ɐpnˈiə", "ˈæpniə",
+        "Stress on the second syllable, uh-PNEE-uh. American: AP-nee-uh."),
 }
 
 # Checked and deliberately NOT fixed. Kept here so nobody 'fixes' them later.
