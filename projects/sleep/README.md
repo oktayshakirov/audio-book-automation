@@ -23,7 +23,7 @@ cover art and the spoken credits, and a mismatch is a rejection.
 | Language | English |
 | Category | HEALTH & FITNESS / Sleep (HEA043000) |
 | Second category | SELF-HELP / Self-Management / Stress Management (SEL024000) |
-| Price | $4.99, the same on every store (Google enforces price parity) |
+| Price | $2.99, the same on every store, matching the other books (Google enforces price parity) |
 | Runtime | 59:33 |
 | Copyright | © 2026 Oktay Shakirov |
 | AI narration | Yes - disclose on every store |

@@ -102,7 +102,7 @@ META = [
     ("Category", "HEALTH &amp; FITNESS / Sleep (HEA043000)"),
     ("Second category", "SELF-HELP / Self-Management / Stress Management "
                         "(SEL024000)"),
-    ("Price", "$4.99 on every store (Google enforces price parity)"),
+    ("Price", "$2.99 on every store, matching the other books (Google enforces price parity)"),
     ("Runtime", "59:33, 13 tracks"),
     ("Copyright", "\u00a9 2026 Oktay Shakirov"),
     ("AI narration", "Yes. Disclose on every store."),
@@ -185,7 +185,7 @@ CHECKS = [
     "subtitle out where a field takes one.",
     "Narrator field reads Kokoro (AI Voice); AI narration disclosed on every "
     "store.",
-    "Price $4.99 on all three stores.",
+    "Price $2.99 on all three stores.",
     "Author's Republic: Google Play deselected as a channel (email them; it "
     "is not self-serve).",
     "Author's Republic: opening and closing credits and the 4:22 sample "
